@@ -68,8 +68,8 @@ records, owners, deadlines, technical identifiers, or project status.
    style, historical cell contents, and table formatting:
    - Upcoming: Date, Agenda, Slides, Recording.
    - Past: Date, Agenda, Slides, Recording / Transcript.
-1. Put each resource in its matching column. Add a notes-directory link in the
-   recording/transcript cell so readers reach the English README and its Chinese
+1. Put each resource in its matching column. Add a notes-directory link after any slide
+   links in the Slides cell so readers reach the English README and its Chinese
    counterpart. Add direct language links if requested; do not add a new column.
 1. Keep unknown resources blank or `TBD`, following nearby rows. Preserve all supplied
    URL parameters and fragments. Do not fabricate a slide deck or meeting recording.
