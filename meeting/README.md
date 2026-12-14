@@ -14,7 +14,7 @@ For background on how the project is governed and how to participate, please see
 
 | Date       | Agenda | Slides | Recording |
 | ---------- | ------ | ------ | --------- |
-| 2026/12/12 | TBD    | TBD    | TBD       |
+| 2026/12/26 | TBD    | TBD    | TBD       |
 
 ## Past Meetings
 
@@ -34,6 +34,7 @@ For background on how the project is governed and how to participate, please see
 | [2026/10/31](./20261031/) | [Google Doc][2026-10-31-agenda]                                                                                | [Google Sliders](https://docs.google.com/presentation/d/1zpgRZcoypmNHLj2FbmrysH9enY6t24EExPJ50sP-240/edit?usp=sharing) [Notes](20261031)                                                                                                           | [DingTalk transcript (Chinese)][2026-10-31-recording]                                                                               |
 | [2026/11/14](./20261114/) | [Google Doc](https://docs.google.com/document/d/1FwouZmKbRE-C0d64kugE8PWB8G1f5Mwt4Z8UJKe01cc/edit?usp=sharing) | [Notes](20261114)                                                                                                                                                                                                                                  | [Ding Talk tanscript(Chinese)](https://shanji.dingtalk.com/app/transcribes/76327569643533313332313839395f343632303933343536335f30)  |
 | [2026/11/28](./20261128/) | [Google Doc](https://docs.google.com/document/d/1h17AF0y7qPoYsFeIoh-dtyfAgu52L73dVWmpywFK4OM/edit?usp=sharing) | [RL-Kernel x AReaL PPTX](20261128/rl-kernel-x-areal.pptx) [Notes](20261128)                                                                                                                                                                        | [Ding Talk tansscript(Chinese)](https://shanji.dingtalk.com/app/transcribes/76327569643535323637373933345f343632303933343536335f30) |
+| [2026/12/12](./20261212/) | [Google Doc](https://docs.google.com/document/d/1h2kqwFE0Ca32TgVspAQQoxipw1gd9-28C7ewr4-f0i0/edit?tab=t.0)     | [SWE-Growth PPTX](20261212/swe-growth.pptx) [Notes](20261212)                                                                                                                                                                                      | [Ding Talk tanscript(Chinese)](https://shanji.dingtalk.com/app/transcribes/76327569643537353831313834395f343632303933343536335f39)  |
 
 ## How to Add Materials
 
