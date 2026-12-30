@@ -10,22 +10,22 @@ governance processes, see [GOVERNANCE.md](../GOVERNANCE.md).
 
 <!-- markdownlint-disable -->
 
-|                            GitHub ID                            |     Name     |  Company / Organization   |
-| :-------------------------------------------------------------: | :----------: | :-----------------------: |
-|         [garrett4wade](https://github.com/garrett4wade)         |    Wei Fu    | IIIS, Tsinghua University |
-|              [rchardx](https://github.com/rchardx)              | Wentai Zhang |   AReaL Team, Ant Group   |
-|               [nuzant](https://github.com/nuzant)               |  Zhiyu Mei   |   AReaL Team, Ant Group   |
-|             [fishcrap](https://github.com/fishcrap)             |  Xujie Shen  |   AReaL Team, Ant Group   |
-|              [fredy12](https://github.com/fredy12)              | Tongkai Yang |   AReaL Team, Ant Group   |
-|         [CormickKneey](https://github.com/CormickKneey)         |  Han Jiang   |   AReaL Team, Ant Group   |
-|             [HwVanICI](https://github.com/HwVanICI)             |  Yong Zhang  |          Huawei           |
-|              [zhenanf](https://github.com/zhenanf)              |  Zhenan Fan  |          Huawei           |
-|             [geshi001](https://github.com/geshi001)             |    Ge Shi    |          Huawei           |
-|     [PrometheusComing](https://github.com/PrometheusComing)     |  Xiaojie Xu  |          Huawei           |
-|               [TaoZex](https://github.com/TaoZex)               | Bingye Chen  |         ByteDance         |
-|        [guozhihao-224](https://github.com/guozhihao-224)        |  Zhihao Guo  |          Xiaomi           |
-| [sitabulaixizawaluduo](https://github.com/sitabulaixizawaluduo) |   Ming Li    |   AReaL Team, Ant Group   |
-|              [HT-Yuan](https://github.com/HT-Yuan)              | Huaqing Yuan |          Tencent          |
+|                            GitHub ID                            |     Name      |  Company / Organization   |
+| :-------------------------------------------------------------: | :-----------: | :-----------------------: |
+|         [garrett4wade](https://github.com/garrett4wade)         |    Wei Fu     | IIIS, Tsinghua University |
+|             [fishcrap](https://github.com/fishcrap)             |  Xujie Shen   |   AReaL Team, Ant Group   |
+|              [fredy12](https://github.com/fredy12)              | Tongkai Yang  |   AReaL Team, Ant Group   |
+|         [CormickKneey](https://github.com/CormickKneey)         |   Han Jiang   |   AReaL Team, Ant Group   |
+|             [HwVanICI](https://github.com/HwVanICI)             |  Yong Zhang   |          Huawei           |
+|              [zhenanf](https://github.com/zhenanf)              |  Zhenan Fan   |          Huawei           |
+|             [geshi001](https://github.com/geshi001)             |    Ge Shi     |          Huawei           |
+|     [PrometheusComing](https://github.com/PrometheusComing)     |  Xiaojie Xu   |          Huawei           |
+|        [guozhihao-224](https://github.com/guozhihao-224)        |  Zhihao Guo   |          Xiaomi           |
+| [sitabulaixizawaluduo](https://github.com/sitabulaixizawaluduo) |   Jiale Li    |   AReaL Team, Ant Group   |
+|              [HT-Yuan](https://github.com/HT-Yuan)              | Huaqing Yuan  |          Tencent          |
+|          [Le8r0nJames](https://github.com/Le8r0nJames)          | Jiawei Zhang  |   AReaL Team, Ant Group   |
+|               [kkli08](https://github.com/kkli08)               |     Ki Li     |      XPENG ROBOTICS       |
+|       [SjeYinTeoIntel](https://github.com/SjeYinTeoIntel)       | ShiYing Zhang |           Intel           |
 
 <!-- markdownlint-restore -->
 
@@ -36,7 +36,10 @@ contributions to the project.
 
 <!-- markdownlint-disable -->
 
-| GitHub ID | Name | Company / Organization |
-| :-------: | :--: | :--------------------: |
+|               GitHub ID               |     Name     |
+| :-----------------------------------: | :----------: |
+| [rchardx](https://github.com/rchardx) | Wentai Zhang |
+|  [nuzant](https://github.com/nuzant)  |  Zhiyu Mei   |
+|  [TaoZex](https://github.com/TaoZex)  | Bingye Chen  |
 
 <!-- markdownlint-restore -->
