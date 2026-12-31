@@ -13,8 +13,8 @@ contributors browsing the community repository can find it easily.
   in the main repository.
 - **Releases:**
   [github.com/areal-project/AReaL/releases](https://github.com/areal-project/AReaL/releases).
-- **Release cadence:** minor releases roughly every two weeks, major releases roughly
-  every quarter. See the main `ROADMAP.md` for the latest cadence.
+- **Release cadence:** minor releases roughly every two weeks to a month, major releases
+  roughly every quarter. See the main `ROADMAP.md` for the latest cadence.
 
 ## How to influence the roadmap
 
