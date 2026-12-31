@@ -24,8 +24,9 @@ governance processes, see [GOVERNANCE.md](../GOVERNANCE.md).
 | [sitabulaixizawaluduo](https://github.com/sitabulaixizawaluduo) |   Jiale Li    |   AReaL Team, Ant Group   |
 |              [HT-Yuan](https://github.com/HT-Yuan)              | Huaqing Yuan  |          Tencent          |
 |          [Le8r0nJames](https://github.com/Le8r0nJames)          | Jiawei Zhang  |   AReaL Team, Ant Group   |
-|               [kkli08](https://github.com/kkli08)               |     Ki Li     |      XPENG ROBOTICS       |
+|               [kkli08](https://github.com/kkli08)               |     Ke Li     |      XPENG ROBOTICS       |
 |       [SjeYinTeoIntel](https://github.com/SjeYinTeoIntel)       | ShiYing Zhang |           Intel           |
+|             [xiazhahe](https://github.com/xiazhahe)             |   Shiyu Nie   |            AMD            |
 
 <!-- markdownlint-restore -->
 
