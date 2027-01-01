@@ -81,8 +81,8 @@ Please review our [Code of Conduct](CODE_OF_CONDUCT.md) before participating and
    with `torchrun` and wait for results.
 
    If you have modified documentation, prepare doc in English and Chinese (use
-   [/translate-doc-zh](../en/reference/ai_assisted_dev.md#commands) if needed), then
-   build the docs and preview locally:
+   [/translate-doc-zh](https://areal-project.github.io/AReaL/en/reference/ai_assisted_dev.html#choose-a-task)
+   if needed), then build the docs and preview locally:
 
    ```bash
    ./docs/build_all.sh

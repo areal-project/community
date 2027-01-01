@@ -6,9 +6,9 @@ everyone and serve as a space for project updates, feature discussions, and Q&A.
 
 For background on how the project is governed and how to participate, please see:
 
-- [Governance](../../GOVERNANCE.md) -- project roles, decision-making, and maintainers
-- [Code of Conduct](../../CODE_OF_CONDUCT.md) -- community standards and reporting
-- [Contributing Guide](../../CONTRIBUTING.md) -- how to get started with contributions
+- [Governance](../GOVERNANCE.md) -- project roles, decision-making, and maintainers
+- [Code of Conduct](../CODE_OF_CONDUCT.md) -- community standards and reporting
+- [Contributing Guide](../CONTRIBUTING.md) -- how to get started with contributions
 
 ## Upcoming Meetings
 
